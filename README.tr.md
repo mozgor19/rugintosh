@@ -36,6 +36,7 @@ Rugintosh masaüstüne, masaüstü ikonlarının hemen üstüne ve bütün pence
 - **Bir kedi.** Arada bir bir kedi (turuncu tekir, gri tekir ya da siyah-beyaz) gelir, halıda birkaç tur dönüp uyur. Tıklarsan mırlar, halıyı çekersen kaçar.
 - **Gün ışığı.** Işık saati takip eder: sabah soldan sıcak güneş, öğlen beyaz, akşam turuncu, gece sıcak bir abajur. Gölgeler de ışıkla birlikte döner.
 - **Ses (varsayılan kapalı).** Halıyı sürüklerken yumuşak yün hışırtısı, düşerken boğuk bir "pof", kediyi sevince mırlama. Hepsi anlık üretiliyor, ses dosyası yok.
+- **Tüm masaüstleri ya da tek masaüstü.** Halı varsayılan olarak her masaüstünde, çünkü masaüstündeki dosyalar da her masaüstünde. Halısız bir çalışma alanı mı istiyorsun? Halıyı bulunduğun masaüstüne sabitle. Masaüstleri arasında geçerken halı gecikmeden, masaüstüyle birlikte kayarak gelir.
 - **Pili yormaz.** Hiçbir şey hareket etmiyorsa simülasyon ve çizim uykuya geçer.
 
 ## Halılar
@@ -54,7 +55,7 @@ Rugintosh masaüstüne, masaüstü ikonlarının hemen üstüne ve bütün pence
 
 1. [Son sürümden](https://github.com/mozgor19/rugintosh/releases/latest) **Rugintosh-x.y.z.dmg** dosyasını indir.
 2. Aç ve **Rugintosh**'u **Uygulamalar** klasörüne sürükle.
-3. Rugintosh'u aç. Masaüstünde bir halı, menü çubuğunda da küçük bir ızgara ikonu belirir.
+3. Rugintosh'u aç. Masaüstünde bir halı, menü çubuğunda da küçük bir geyik ikonu belirir.
 
 ### "Apple, Rugintosh'u doğrulayamadı…"
 
@@ -73,8 +74,8 @@ Bunu yalnızca bir kez yapman yeterli.
 | Halıyı sürükle | Kumaş gibi bükülür, katlanır, kayar |
 | Köşeyi katla | Katlı kalır; dosyaları altına sürükle, sonra geri ört |
 | <kbd>⌥</kbd>'a basılı tut | Tutamaçlar çıkar: köşeler döndürür ve boyutlandırır, orta kısım taşır, **Halılar** seçim penceresini açar |
-| <kbd>⌥</kbd><kbd>⇧</kbd><kbd>R</kbd> | Bütün masaüstünü ört / halıyı geri al |
-| Menü çubuğu ikonu | Halı seçimi, göster/gizle, düzelt, ses, gün ışığı, kedi, kediyi çağır, çıkış |
+| <kbd>⌥</kbd><kbd>⇧</kbd><kbd>R</kbd> | Bütün masaüstünü ört / halıyı geri al (sabitlenmiş halıyı bulunduğun masaüstüne de getirir) |
+| Menü çubuğundaki geyik ikonu | Halı seçimi, göster/gizle, düzelt, ses, gün ışığı, kedi, kediyi çağır, tüm masaüstleri / sadece bu masaüstü, çıkış |
 | Uyuyan kediye tıkla | ♥ (ses açıksa bir de mırlama) |
 
 ## Gizlilik

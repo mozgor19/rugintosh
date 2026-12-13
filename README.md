@@ -36,6 +36,7 @@ Rugintosh lays a rug on your desktop, just above your desktop icons and below ev
 - **A cat.** Every now and then a cat (ginger, silver tabby or tuxedo) walks in, turns a few circles on the rug and falls asleep. Click it and it purrs. Pull the rug and it bolts.
 - **Daylight.** The light follows the clock: warm morning sun from the left, white at noon, orange in the evening, a cosy lamp at night. Shadows move with it.
 - **Sound (off by default).** Soft wool rustle when you drag the rug, a muffled thump when it lands, a purr when you pet the cat. Everything is synthesized on the fly; no audio files.
+- **All desktops, or just one.** The rug is on every desktop by default, because your desktop files are too. Prefer a rug-free workspace? Pin it to the desktop you're on, and it'll slide in and out smoothly as you switch desktops.
 - **Light on your battery.** When nothing moves, the simulation and rendering go to sleep.
 
 ## The rugs
@@ -54,7 +55,7 @@ Rugintosh lays a rug on your desktop, just above your desktop icons and below ev
 
 1. Download **Rugintosh-x.y.z.dmg** from the [latest release](https://github.com/mozgor19/rugintosh/releases/latest).
 2. Open it and drag **Rugintosh** into **Applications**.
-3. Open Rugintosh. A rug appears on your desktop and a small grid icon appears in the menu bar.
+3. Open Rugintosh. A rug appears on your desktop and a little stag icon appears in the menu bar.
 
 ### "Apple could not verify Rugintosh…"
 
@@ -73,8 +74,8 @@ You only need to do this once.
 | Drag the rug | It bends, folds and slides like cloth |
 | Fold a corner back | It stays folded; slide files underneath, then flip it back |
 | Hold <kbd>⌥</kbd> | Handles appear: corners rotate and resize, the middle moves, **Halılar** opens the rug picker |
-| <kbd>⌥</kbd><kbd>⇧</kbd><kbd>R</kbd> | Cover the whole desktop / put the rug back |
-| Menu bar icon | Rug picker, show/hide, straighten, sound, daylight, cat, call the cat, quit |
+| <kbd>⌥</kbd><kbd>⇧</kbd><kbd>R</kbd> | Cover the whole desktop / put the rug back (also brings a pinned rug to the desktop you're on) |
+| Menu bar stag icon | Rug picker, show/hide, straighten, sound, daylight, cat, call the cat, all desktops / this desktop only, quit |
 | Click the sleeping cat | ♥ (and a purr if sound is on) |
 
 The interface is in Turkish for now.

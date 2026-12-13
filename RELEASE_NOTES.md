@@ -14,6 +14,7 @@ Not notarized yet: the first time, macOS will warn you. See [Install](https://gi
 - A cat that comes by now and then to nap on your rug
 - Light that follows the time of day
 - Optional sounds (off by default)
+- On every desktop, or pinned to just one; slides in smoothly when you switch desktops
 
 Requires macOS 13 Ventura or later. Universal: Apple Silicon and Intel.
 
@@ -35,5 +36,6 @@ Henüz notarize edilmedi: ilk açılışta macOS uyarı verir. Tek seferlik çö
 - Arada bir gelip halında uyuyan bir kedi
 - Günün saatine göre değişen ışık
 - İsteğe bağlı sesler (varsayılan kapalı)
+- Her masaüstünde ya da tek bir masaüstüne sabitli; masaüstleri arasında geçerken akıcı şekilde kayarak gelir
 
 macOS 13 Ventura veya sonrası gerekir. Apple Silicon ve Intel'de çalışır.
